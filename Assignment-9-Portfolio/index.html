@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمد حسن عقل | مطور واجهات أمامية</title>
+  <meta name="description" content="بورتفوليو محمد حسن عقل - مطور واجهات أمامية" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top site-navbar" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-mark">م</span>
+        <span class="brand-text">محمد حسن</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="فتح القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">عني</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">المهارات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">الأعمال</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">الخبرة</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">التوصيات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <button class="btn btn-icon" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي">
+            <i class="bi bi-moon-stars"></i>
+          </button>
+          <a href="#contact" class="btn btn-primary btn-sm px-3">وظفني</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero section" id="home">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge-available"><span class="dot"></span> متاح للعمل الحر</span>
+          <p class="hero-hello">أهلاً، أنا 👋</p>
+          <h1 class="hero-name">محمد حسن عقل</h1>
+          <h2 class="hero-title">Frontend Developer</h2>
+          <p class="hero-text">
+            بحوّل الأفكار لواجهات <span class="text-gradient">سريعة ومتجاوبة</span>.
+            طالب في تراك الويب بـ Route Academy، ببني مواقع بـ HTML و CSS و Bootstrap
+            و JavaScript، وبتعلم كل يوم حاجة جديدة.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary btn-lg">استكشف أعمالي</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">تواصل معي</a>
+          </div>
+          <ul class="hero-tags">
+            <li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="code-card">
+            <div class="code-card-head">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="file-name">mohamed.js</span>
+            </div>
+            <pre class="code-body"><code><span class="c-key">const</span> <span class="c-var">mohamed</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">"محمد حسن عقل"</span>,
+  <span class="c-prop">role</span>: <span class="c-str">"Frontend Developer"</span>,
+  <span class="c-prop">track</span>: <span class="c-str">"Route Academy - Web"</span>,
+  <span class="c-prop">skills</span>: [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"Bootstrap"</span>, <span class="c-str">"JS"</span>],
+  <span class="c-prop">learning</span>: <span class="c-bool">true</span>,
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">من أنا</span>
+        <h2 class="section-title">عن <span class="text-gradient">محمد</span></h2>
+      </div>
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5">
+          <div class="about-card">
+            <div class="about-avatar"><i class="bi bi-person-bounding-box"></i></div>
+            <h3 class="h5 mb-2">محمد حسن عقل</h3>
+            <p class="text-muted mb-3">مطور واجهات أمامية</p>
+            <ul class="about-facts">
+              <li><i class="bi bi-geo-alt"></i> مصر</li>
+              <li><i class="bi bi-mortarboard"></i> Route Academy - تراك الويب</li>
+              <li><i class="bi bi-code-slash"></i> HTML, CSS, Bootstrap, JavaScript</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <p class="lead-text">
+            بحب أحوّل التصميم لواجهة حقيقية تشتغل على أي شاشة. بدأت رحلتي في تطوير الويب
+            مع تراك الويب في Route Academy، واتعلمت HTML و CSS و Flexbox و Responsive
+            Design و Bootstrap، ودلوقتي شغال على JavaScript والـ DOM.
+          </p>
+          <p class="lead-text">
+            كل مشروع هنا عملته بنفسي ضمن التاسكات، من أول صفحة بسيطة لحد تطبيق بيستخدم
+            API حقيقية. هدفى أكتب كود نضيف، سهل القراءة، ويشتغل صح على الموبايل قبل
+            الديسكتوب.
+          </p>
+          <div class="row g-3 mt-4">
+            <div class="col-6 col-md-3"><div class="stat-card"><h3>+6</h3><p>مشاريع</p></div></div>
+            <div class="col-6 col-md-3"><div class="stat-card"><h3>+24</h3><p>محاضرة</p></div></div>
+            <div class="col-6 col-md-3"><div class="stat-card"><h3>87%</h3><p>حضور</p></div></div>
+            <div class="col-6 col-md-3"><div class="stat-card"><h3>∞</h3><p>حماس</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">ما أتقنه</span>
+        <h2 class="section-title">المهارات و<span class="text-gradient">التقنيات</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-filetype-html"></i> HTML5</span><span>95%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 95%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-filetype-css"></i> CSS3</span><span>90%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 90%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-bootstrap"></i> Bootstrap</span><span>85%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-filetype-js"></i> JavaScript</span><span>75%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 75%"></div></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-diagram-3"></i> DOM &amp; Events</span><span>80%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 80%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-phone"></i> Responsive Design</span><span>88%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 88%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-git"></i> Git &amp; GitHub</span><span>70%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 70%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-top"><span><i class="bi bi-cloud-arrow-down"></i> APIs / Fetch</span><span>72%</span></div>
+            <div class="progress"><div class="progress-bar" style="width: 72%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">أعمالي</span>
+        <h2 class="section-title">معرض <span class="text-gradient">المشاريع</span></h2>
+      </div>
+
+      <div class="portfolio-tabs" id="portfolioTabs" role="tablist">
+        <button class="tab-btn active" data-filter="all" type="button">الكل</button>
+        <button class="tab-btn" data-filter="web" type="button">مواقع الويب</button>
+        <button class="tab-btn" data-filter="app" type="button">التطبيقات</button>
+        <button class="tab-btn" data-filter="design" type="button">تصميم</button>
+      </div>
+
+      <div class="row g-4" id="portfolioGrid">
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="app">
+          <article class="project-card">
+            <div class="project-thumb thumb-space"><i class="bi bi-rocket-takeoff"></i></div>
+            <div class="project-body">
+              <span class="project-tag">تطبيق</span>
+              <h3>Cosmos Space Dashboard</h3>
+              <p>لوحة فضائية بتستخدم NASA APOD و SpaceDevs و Solar System APIs لعرض الصور والرحلات والكواكب.</p>
+              <ul class="project-tech"><li>JavaScript</li><li>Fetch API</li><li>Bootstrap</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="app">
+          <article class="project-card">
+            <div class="project-thumb thumb-contact"><i class="bi bi-person-lines-fill"></i></div>
+            <div class="project-body">
+              <span class="project-tag">تطبيق</span>
+              <h3>ContactHub</h3>
+              <p>إدارة جهات اتصال كاملة: إضافة وتعديل وحذف وبحث، مع تحقق من رقم الموبايل المصري.</p>
+              <ul class="project-tech"><li>JavaScript</li><li>CRUD</li><li>LocalStorage</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="web">
+          <article class="project-card">
+            <div class="project-thumb thumb-games"><i class="bi bi-controller"></i></div>
+            <div class="project-body">
+              <span class="project-tag">موقع ويب</span>
+              <h3>Games Arena</h3>
+              <p>لاندنج بيدج لألعاب بستايل داكن، مع سلايدر وهوفر إفكتس وScrollspy.</p>
+              <ul class="project-tech"><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="web">
+          <article class="project-card">
+            <div class="project-thumb thumb-drone"><i class="bi bi-camera-drone"></i></div>
+            <div class="project-body">
+              <span class="project-tag">موقع ويب</span>
+              <h3>Ultimate Drone</h3>
+              <p>صفحة منتج درون بأقسام Hero و Features و Reviews و Related Products.</p>
+              <ul class="project-tech"><li>HTML</li><li>CSS</li><li>Responsive</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="design">
+          <article class="project-card">
+            <div class="project-thumb thumb-blog"><i class="bi bi-pencil-square"></i></div>
+            <div class="project-body">
+              <span class="project-tag">تصميم</span>
+              <h3>The UX Review Blog</h3>
+              <p>مدونة بستايل Neubrutalism، اعتماد كامل على الـ box-shadow والـ text-shadow.</p>
+              <ul class="project-tech"><li>HTML</li><li>CSS</li><li>Neubrutalism</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="app">
+          <article class="project-card">
+            <div class="project-thumb thumb-dinner"><i class="bi bi-egg-fried"></i></div>
+            <div class="project-body">
+              <span class="project-tag">تطبيق</span>
+              <h3>What's For Dinner</h3>
+              <p>تطبيق بيختار وجبة عشوائية من مجموعة وصفات باستخدام Objects و Arrays.</p>
+              <ul class="project-tech"><li>JavaScript</li><li>Functions</li><li>Arrays</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">مسيرتي</span>
+        <h2 class="section-title">الخبرة <span class="text-gradient">العملية</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date">2025 - الآن</span>
+          <h3>طالب - تراك تطوير الويب</h3>
+          <h4>Route Academy</h4>
+          <p>دراسة HTML و CSS و Flexbox و Responsive Design و Bootstrap ثم JavaScript والـ DOM، مع تاسكات أسبوعية ووركشوبس.</p>
+          <ul class="timeline-tags"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2025</span>
+          <h3>مشاريع تدريبية</h3>
+          <h4>مشاريع شخصية</h4>
+          <p>بناء لوحات وصفحات منتج وتطبيقات صغيرة بـ JavaScript، وربطها بـ APIs حقيقية ونشرها على GitHub.</p>
+          <ul class="timeline-tags"><li>Git</li><li>GitHub</li><li>APIs</li></ul>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2024</span>
+          <h3>البداية</h3>
+          <h4>تعلم ذاتي</h4>
+          <p>أول خطوة في عالم الويب: HTML و CSS، وأول صفحة شخصية على الإنترنت.</p>
+          <ul class="timeline-tags"><li>HTML</li><li>CSS</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">آراء الزملاء</span>
+        <h2 class="section-title">ماذا <span class="text-gradient">يقولون</span></h2>
+      </div>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <i class="bi bi-quote"></i>
+              <p>محمد من أنشط الناس في الجروب، دايماً بيسأل ويجرب بنفسه. تاسكاته بتوصل في وقتها وبمستوى حلو.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">أ</div>
+                <div><h4>أحمد سامي</h4><span>زميل في التراك</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <i class="bi bi-quote"></i>
+              <p>شغل نضيف واهتمام بالتفاصيل، خصوصاً في الـ Responsive. الكود سهل يتقرأ وسهل يتعدل.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">م</div>
+                <div><h4>مريم خالد</h4><span>مطورة واجهات</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <i class="bi bi-quote"></i>
+              <p>اتعلم بسرعة وبيحب يفهم اللي بيكتبه مش بس يخلص التاسك. ده اللي بيفرق على المدى الطويل.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">ك</div>
+                <div><h4>كريم ياسر</h4><span>منتور</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="btn btn-icon" id="prevTestimonial" type="button" aria-label="السابق">
+            <i class="bi bi-arrow-right"></i>
+          </button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="btn btn-icon" id="nextTestimonial" type="button" aria-label="التالي">
+            <i class="bi bi-arrow-left"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">جاهز نبدأ؟</span>
+        <h2 class="section-title">تواصل <span class="text-gradient">معي</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="contact-card" href="mailto:mohamedakl20123@gmail.com">
+            <i class="bi bi-envelope"></i>
+            <div><h3>الإيميل</h3><p>mohamedakl20123@gmail.com</p></div>
+          </a>
+          <a class="contact-card" href="https://github.com/mohamed3ql" target="_blank" rel="noopener">
+            <i class="bi bi-github"></i>
+            <div><h3>GitHub</h3><p>github.com/mohamed3ql</p></div>
+          </a>
+          <div class="contact-card">
+            <i class="bi bi-geo-alt"></i>
+            <div><h3>المكان</h3><p>مصر</p></div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <form class="contact-form needs-validation" id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">الاسم</label>
+                <input type="text" class="form-control" id="name" required />
+                <div class="invalid-feedback">اكتب اسمك من فضلك.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">الإيميل</label>
+                <input type="email" class="form-control" id="email" required />
+                <div class="invalid-feedback">اكتب إيميل صحيح.</div>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">الرسالة</label>
+                <textarea class="form-control" id="message" rows="5" required></textarea>
+                <div class="invalid-feedback">اكتب رسالتك من فضلك.</div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary btn-lg" type="submit">إرسال الرسالة</button>
+                <p class="form-note" id="formNote" role="status"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-1">© <span id="year"></span> محمد حسن عقل - كل الحقوق محفوظة.</p>
+      <p class="mb-0 small">اتعمل بـ HTML و CSS و Bootstrap و JavaScript</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="الرجوع لأعلى">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <button class="settings-toggle" id="settingsToggle" type="button" aria-label="تخصيص الألوان والخطوط">
+    <i class="bi bi-gear"></i>
+  </button>
+
+  <aside class="settings-sidebar" id="settingsSidebar" aria-hidden="true">
+    <div class="settings-head">
+      <h3>خصّص القالب</h3>
+      <button class="btn btn-icon" id="settingsClose" type="button" aria-label="إغلاق">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+    <div class="settings-body">
+      <h4>لون القالب</h4>
+      <div class="color-swatches" id="colorSwatches">
+        <button class="swatch active" data-color="#6366f1" style="--swatch: #6366f1" aria-label="بنفسجي"></button>
+        <button class="swatch" data-color="#0ea5e9" style="--swatch: #0ea5e9" aria-label="أزرق"></button>
+        <button class="swatch" data-color="#10b981" style="--swatch: #10b981" aria-label="أخضر"></button>
+        <button class="swatch" data-color="#f59e0b" style="--swatch: #f59e0b" aria-label="برتقالي"></button>
+        <button class="swatch" data-color="#ef4444" style="--swatch: #ef4444" aria-label="أحمر"></button>
+      </div>
+      <h4>الخط</h4>
+      <select class="form-select" id="fontSelect">
+        <option value="'Cairo', sans-serif">Cairo</option>
+        <option value="'Tajawal', sans-serif">Tajawal</option>
+        <option value="system-ui, sans-serif">System</option>
+      </select>
+      <button class="btn btn-outline-secondary w-100 mt-4" id="resetSettings" type="button">إعادة الضبط</button>
+    </div>
+  </aside>
+  <div class="settings-backdrop" id="settingsBackdrop"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
